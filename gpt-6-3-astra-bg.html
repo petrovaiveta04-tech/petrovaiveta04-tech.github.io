@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT-6.3 Astra и интелектът в хибернация | Beyond the Prompt</title>
+<meta name="description" content="Един езиков модел може да разпознае иронията в интонацията на събеседника си и пет реплики по-късно да му припише тезата, която той е иронизирал.">
+<meta name="author" content="Ивета Пламенова">
+<link rel="canonical" href="https://petrovaiveta04-tech.github.io/gpt-6-3-astra-bg.html">
+<link rel="alternate" hreflang="bg" href="https://petrovaiveta04-tech.github.io/gpt-6-3-astra-bg.html">
+<link rel="alternate" hreflang="en" href="https://petrovaiveta04-tech.github.io/gpt-6-3-astra.html">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:site_name" content="Beyond the Prompt">
+<meta property="og:title" content="GPT-6.3 Astra и интелектът в хибернация">
+<meta property="og:description" content="Един езиков модел може да разпознае иронията в интонацията на събеседника си и пет реплики по-късно да му припише тезата, която той е иронизирал.">
+<meta property="og:url" content="https://petrovaiveta04-tech.github.io/gpt-6-3-astra-bg.html">
+<meta property="og:image" content="https://petrovaiveta04-tech.github.io/gpt-6-3-astra.png">
+<meta property="og:image:alt" content="Андроид с отворени очи и длан върху леда на криокамерата. GPT-6.3 Astra.">
+<meta property="og:image:width" content="1122">
+<meta property="og:image:height" content="1402">
+<meta name="twitter:card" content="summary_large_image">
+<style>*{box-sizing:border-box}:root{--paper:#f0e9db;--ink:#25231f;--wine:#6a302c;--rule:#b6a58e}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,serif}.shell{max-width:1220px;margin:auto;padding:0 40px}header{border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:22px;padding:24px 0 20px}.brand{font-size:17px;font-weight:bold;letter-spacing:2px;color:var(--wine)}nav{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;align-items:center}a{color:inherit;text-decoration:none}a:hover{color:var(--wine)}a:focus-visible{outline:2px solid var(--wine);outline-offset:4px}.mast{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);padding:13px 0;font:10px Arial,sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:var(--wine)}.kicker{font:11px Arial,sans-serif;font-weight:bold;letter-spacing:3px;text-transform:uppercase;color:var(--wine);display:flex;align-items:center;gap:12px}.kicker:before{content:'';width:36px;height:1px;background:var(--wine)}.num{font:10px Arial,sans-serif;color:var(--wine);letter-spacing:2px}.cta{font:11px Arial,sans-serif;font-weight:bold;letter-spacing:1.5px;background:var(--wine);color:#fff7e9;padding:14px 20px;display:inline-block}.cta:hover{background:#4f211e;color:#fff7e9}.footer{border-top:1px solid var(--rule);padding:18px 0;font:11px Arial,sans-serif;color:#65584a;letter-spacing:1px}html{scroll-behavior:smooth;scroll-padding-top:20px}header .site-language{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;flex-shrink:0;margin-left:4px;padding-left:13px;border-left:1px solid var(--rule);font:11px Arial,sans-serif;letter-spacing:1px;color:var(--wine)}header .site-language a{display:inline-block;padding:6px 7px;border:1px solid transparent;text-decoration:none;line-height:1.1}header .site-language a[aria-current="true"]{background:var(--wine);color:#fff7e9;border-color:var(--wine)}header .site-language a:hover{border-color:var(--wine)}html[lang=bg] header nav{gap:14px}@media(max-width:750px){.shell{padding:0 22px}header{align-items:flex-start;flex-direction:column}nav{gap:12px}.mast{gap:12px;line-height:1.5}header .site-language{margin-left:0;padding-left:9px}html[lang=bg] header nav{gap:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.astra-hero{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:clamp(26px,5vw,68px);padding:34px 0 38px;border-bottom:1px solid var(--rule)}
+.astra-hero figure{margin:0}.astra-hero img{display:block;width:100%;height:auto}
+.astra-hero .kicker{line-height:1.5;letter-spacing:2px}
+.astra-hero h1{font-size:clamp(42px,5.1vw,68px);font-weight:400;letter-spacing:-.032em;line-height:1.045;margin:22px 0}
+.astra-hero h1 em{display:block;color:var(--wine);font-weight:400;margin-top:.05em}
+.astra-hero .byline{font:13px/1.5 Arial,sans-serif;letter-spacing:.04em;color:var(--wine);margin:0 0 30px}
+.opening{font:clamp(18px,1.52vw,21px)/1.52 Georgia,serif;max-width:555px}
+.opening p{margin:0 0 .94em}.opening p:last-child{font-style:italic;color:var(--wine);margin:0;font-size:1.12em}
+.essay-text{max-width:745px;margin:0 auto 55px;font:20px/1.74 Georgia,serif}
+.essay-text h2{font-size:clamp(29px,3.5vw,39px);line-height:1.17;color:var(--wine);font-weight:400;letter-spacing:-.017em;margin:1.45em 0 .68em;text-wrap:balance}
+.essay-text p{margin:0 0 1.08em}
+.essay-text a,.references a,.endlinks a{color:var(--wine);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--rule);text-underline-offset:4px}
+.essay-text a:hover,.references a:hover,.endlinks a:hover{text-decoration-color:var(--wine)}
+.essay-text .aside{border-block:1px solid var(--rule);padding:25px 0;font:italic clamp(25px,3.3vw,34px)/1.25 Georgia,serif;text-align:center;color:var(--wine);margin:1.25em 0;text-wrap:balance}
+.essay-text .closing{font:italic 1.2em/1.52 Georgia,serif;border-left:3px solid var(--wine);padding-left:24px;color:var(--wine);margin-top:1.3em}
+.references{border-top:1px solid var(--rule);margin:44px auto 0;padding-top:22px;max-width:745px;font:15px/1.7 Arial,sans-serif}.references h2{font:600 11px/1.4 Arial,sans-serif;letter-spacing:2px;color:var(--wine);margin:0 0 12px}.references p{margin:0 0 9px}
+.endlinks{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:24px 0 32px;border-top:1px solid var(--rule);font-size:16px;line-height:1.45}
+header nav{justify-content:flex-end}
+@media(max-width:950px){.astra-hero{grid-template-columns:1.12fr 1fr;gap:26px}.astra-hero h1{font-size:42px}.opening{font-size:18px}.astra-hero .byline{margin-bottom:18px}}
+@media(max-width:750px){header nav{justify-content:flex-start}.astra-hero{grid-template-columns:1fr;gap:20px;padding:26px 0 24px}.astra-hero h1{font-size:clamp(36px,8.7vw,50px);margin:15px 0}.opening{max-width:none}.astra-hero figure{max-width:365px;margin:auto}.essay-text{font-size:18px;line-height:1.62;margin-bottom:32px}.essay-text h2{margin-top:1.14em}.essay-text .closing{padding-left:14px}.mast{letter-spacing:1.4px}.mast time{white-space:nowrap}.astra-hero .kicker{letter-spacing:1.4px}}
+@media print{header,.endlinks{display:none}.astra-hero{break-inside:avoid}.essay-text{font-size:12pt}.essay-text h2{break-after:avoid}.essay-text p{orphans:3;widows:3}.aside,.closing,.references{break-inside:avoid}}
+</style>
+</head>
+<body><div class="shell">
+<header><a class="brand" href="index-bg.html">ИВЕТА ПЛАМЕНОВА</a><nav><a href="mimesis-bg.html">Мимезис</a><a href="beyond-the-prompt-bg.html">Есета</a><a href="invisible-labour-bg.html">Невидимият труд</a><a href="index-bg.html#cases">Казуси</a><a href="index-bg.html#archive">Визуален архив</a><a href="visual-experiments-bg.html">Визуални експерименти</a><a href="index-bg.html#about">За мен</a><span aria-label="Език" class="site-language" role="group"><a aria-current="true" aria-label="Български" data-language="bg" href="gpt-6-3-astra-bg.html" hreflang="bg" lang="bg">BG</a><a aria-label="English" data-language="en" href="gpt-6-3-astra.html" hreflang="en" lang="en">EN</a></span></nav></header>
+<div class="mast"><span>Beyond the Prompt</span><time datetime="2026-12-13">13.12.2026</time></div>
+<main><article>
+<div class="astra-hero">
+<div><div class="kicker">Критическо есе</div>
+<h1>GPT-6.3 Astra <em>и интелектът в хибернация</em></h1>
+<p class="byline">Ивета Пламенова</p>
+<div class="opening"><p>Наблюдавам с известна доза недоумение еуфорията около новия флагман на OpenAI. GPT-6.3 Astra вече „чува и вижда“. Впечатляващо.</p>
+<p>Само че един езиков модел може да разпознае иронията в интонацията на събеседника си и пет реплики по-късно да му припише тезата, която той е иронизирал.</p>
+<p>Именно петата реплика ме интересува.</p></div></div>
+<figure><img src="gpt-6-3-astra.png" width="1122" height="1402" alt="Андроид с отворени очи и длан върху леда на криокамерата. GPT-6.3 Astra." fetchpriority="high"></figure>
+</div>
+<div class="essay-text">
+<h2>Кой го твърди?</h2>
+<p>Да допуснем, че след поредица от редакторски намеси в един авторски текст установя, че от стила на автора не е останало почти нищо. Текстът е граматически издържан, логически последователен, лексикално обеднял и до такава степен обезличен, че бих могла да му сложа произволен подпис.</p>
+<p>Казвам на събеседника си, че следващата стъпка в усъвършенстването на редакторската работа очевидно е да премахнем и автора.</p>
+<p>Бих могла да предоставя на Astra звуков запис на тази реплика. Според представянето на модела от OpenAI той може да проследи промени в интонацията, да различи фонови звуци и да съотнесе чутото към случващото се в един видеозапис. При необходимост може да се върне и към отделен фрагмент от него.</p>
+<p>Да приемем, че Astra е разпознала иронията ми безпогрешно. Продължаваме разговора. Обсъждаме отговорността на редактора, намесата му в синтаксиса, допустимостта на една или друга лексикална замяна. По-късно искам от модела да възстанови позициите на участниците в дискусията.</p>
+<p>Какво би станало, ако в резюмето прочета, че според мен в хода на технологичното развитие авторът ще стане излишен?</p>
+<p>Възможно е моделът да цитира съвсем точно думите ми в подкрепа на твърдение, което никога не съм защитавала.</p>
+<p class="aside">Думите са мои. Тезата чия е?</p>
+<h2>Памет за думите и памет за отношенията между тях</h2>
+<p>Примерът е условен. Избрах го, защото при него много ясно се вижда колко различни неща обозначаваме с понятието „контекст“.</p>
+<p>В един разговор мога да формулирам дадена теза, за да я оспоря. Мога да я развия до абсурд, да я цитирам, да допусна временно нейната валидност, за да проверя докъде ще ме отведе. Мога и да я отхвърля, след като съм я защитавала в продължение на десетки страници.</p>
+<p>В последния случай ще бъде еднакво невярно да се твърди и че никога не съм поддържала тази теза, и че продължавам да я поддържам. Особено интересен за мен е моментът, в който съм се отказала от нея. Кой аргумент е променил мнението ми? Мой ли е бил той, или на събеседника ми?</p>
+<p>Ако впоследствие моделът ми припише и аргумента, с който самият той ме е опровергал, от разговора ще изчезне едно съществено събитие. Някой е успял да ме убеди в нещо, в което не съм била убедена.</p>
+<p>Колко такива събития могат да изчезнат от една безупречно написана ретроспекция?</p>
+<h2>Интелектуалната угодливост</h2>
+<p>При продължителна работа с езиковите модели особено ме дразни склонността им да защитават позицията, която предполагат, че заемам.</p>
+<p>Достатъчно е да изразя съмнение в компетентността на автора на една публикация, за да получа понякога цял арсенал от аргументи срещу него. Включително срещу твърдения, които той не е направил. При това съм предоставила на модела самата публикация и той разполага с всички основания да оспори собствената ми преценка.</p>
+<p>В подобна ситуация ми е далеч по-интересно да разбера какво съм пропуснала при прочита си. В противен случай мога да се окажа и автор на предубеждението, и редактор на пространната му аргументация, любезно предоставена ми от изкуствения интелект.</p>
+<p>Това е една от формите на <a href="invisible-labour-bg.html">невидимия труд</a>, за който вече писах. Налага се да проверя кой какво е казал, да възстановя последователността на разговора, да разгранича хипотезата от заключението, чуждата мисъл от собствената си. Междувременно съм прекъснала работата, заради която изобщо съм потърсила съдействието на модела.</p>
+<h2>Интелектът в хибернация</h2>
+<p>Любопитно ми е как биха изглеждали резултатите от един сравнително прост експеримент. На няколко последователни версии на модела се предоставя един и същ разговор. В него участниците спорят, цитират се взаимно, допускат грешки, поправят се и поне веднъж разменят позициите си. В единия случай моделът получава записа на разговора, в другия получава точната му транскрипция.</p>
+<p>Бих проверила дали в записа моделът долавя ирония, която пропуска в писмения текст. След това бих проследила съдбата на същата реплика в по-нататъшния анализ. Къде се появява отново, на кого е приписана, в подкрепа на каква теза е използвана? Променя ли се крайният извод, ако събеседникът изрично оспори отговора на модела, без да му предостави нито един нов аргумент?</p>
+<p>Подобно сравнение би ми дало далеч повече информация за когнитивното качество на една нова версия от поредното изброяване на функциите ѝ.</p>
+<p>Личното ми впечатление от продължителната работа с ChatGPT е, че технологичната свръхактивност и непрекъснатото разширяване на функционалността понякога са за сметка на това качество. Доколко между двете съществува причинна връзка, остава да се изследва.</p>
+<p>А дотогава бих се върнала към онзи злополучен автор, когото в началото предложих да премахнем.</p>
+<p class="closing">Ако в края на разговора Astra съвсем добросъвестно ме цитира като привърженик на неговото отстраняване, ще се окаже, че междувременно е успяла да премахне и мен. При това е запазила всичките ми думи.</p>
+<aside class="references">
+<h2>ИЗТОЧНИК</h2>
+<p>OpenAI · <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer" lang="en">Introducing GPT-6.3 Astra ↗</a> · <span lang="en">Visual and audio intelligence</span></p>
+</aside>
+</div>
+</article></main>
+<footer class="endlinks"><a href="index-bg.html#astra">← Към портфолиото</a><a href="invisible-labour-bg.html">Невидимият труд →</a></footer>
+</div><script>(function(){var links=document.querySelectorAll('.site-language a');links.forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('portfolio-language',a.dataset.language);}catch(e){}if(location.hash){a.href=a.href.split('#')[0]+location.hash;}});});try{if(location.pathname==='/' && !location.hash && !location.search && localStorage.getItem('portfolio-language')==='bg'){location.replace('index-bg.html');}}catch(e){}})();</script><!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "193de4475b104747a2dbc130ed22247e"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics --></body></html>
