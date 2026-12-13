@@ -44,11 +44,21 @@ header nav{justify-content:flex-end}
 @media(max-width:750px){header nav{justify-content:flex-start}.astra-hero{grid-template-columns:1fr;gap:20px;padding:26px 0 24px}.astra-hero h1{font-size:clamp(36px,8.7vw,50px);margin:15px 0}.opening{max-width:none}.astra-hero figure{max-width:365px;margin:auto}.essay-text{font-size:18px;line-height:1.62;margin-bottom:32px}.essay-text h2{margin-top:1.14em}.essay-text .closing{padding-left:14px}.mast{letter-spacing:1.4px}.mast time{white-space:nowrap}.astra-hero .kicker{letter-spacing:1.4px}}
 @media print{header,.endlinks{display:none}.astra-hero{break-inside:avoid}.essay-text{font-size:12pt}.essay-text h2{break-after:avoid}.essay-text p{orphans:3;widows:3}.aside,.closing,.references{break-inside:avoid}}
 </style>
-</head>
+<style>
+.author-protected{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.author-protected img{-webkit-user-drag:none;-webkit-touch-callout:none}
+.author-protected :is(a,button,summary,video,audio){-webkit-touch-callout:default}
+.author-protected :is(a[href^="mailto:"],a[href^="tel:"],input,textarea,[contenteditable="true"]){-webkit-user-select:text;user-select:text}
+.author-rights{padding:21px 0 25px;border-top:1px solid var(--rule);color:#594e42;font:13px/1.58 Arial,sans-serif;letter-spacing:normal}
+.author-rights strong{display:block;color:var(--wine);font:600 12px/1.5 Arial,sans-serif;letter-spacing:.07em;margin-bottom:6px}
+.author-rights p{max-width:920px;font:inherit;color:inherit;margin:0;text-wrap:pretty}
+.author-rights small{font:11px/1.5 Arial,sans-serif;letter-spacing:.09em}
+@media print{.author-rights{break-inside:avoid}}
+</style></head>
 <body><div class="shell">
 <header><a class="brand" href="index-bg.html">ИВЕТА ПЛАМЕНОВА</a><nav><a href="mimesis-bg.html">Мимезис</a><a href="beyond-the-prompt-bg.html">Есета</a><a href="invisible-labour-bg.html">Невидимият труд</a><a href="index-bg.html#cases">Казуси</a><a href="index-bg.html#archive">Визуален архив</a><a href="visual-experiments-bg.html">Визуални експерименти</a><a href="index-bg.html#about">За мен</a><span aria-label="Език" class="site-language" role="group"><a aria-current="true" aria-label="Български" data-language="bg" href="gpt-6-3-astra-bg.html" hreflang="bg" lang="bg">BG</a><a aria-label="English" data-language="en" href="gpt-6-3-astra.html" hreflang="en" lang="en">EN</a></span></nav></header>
 <div class="mast"><span>Beyond the Prompt</span><time datetime="2026-12-13">13.12.2026</time></div>
-<main><article>
+<main class="author-protected"><article>
 <div class="astra-hero">
 <div><div class="kicker">Критическо есе</div>
 <h1>GPT-6.3 Astra <em>и интелектът в хибернация</em></h1>
@@ -91,5 +101,30 @@ header nav{justify-content:flex-end}
 </aside>
 </div>
 </article></main>
-<footer class="endlinks"><a href="index-bg.html#astra">← Към портфолиото</a><a href="invisible-labour-bg.html">Невидимият труд →</a></footer>
-</div><script>(function(){var links=document.querySelectorAll('.site-language a');links.forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('portfolio-language',a.dataset.language);}catch(e){}if(location.hash){a.href=a.href.split('#')[0]+location.hash;}});});try{if(location.pathname==='/' && !location.hash && !location.search && localStorage.getItem('portfolio-language')==='bg'){location.replace('index-bg.html');}}catch(e){}})();</script><!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "193de4475b104747a2dbc130ed22247e"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics --></body></html>
+<div class="endlinks"><a href="index-bg.html#astra">← Към портфолиото</a><a href="invisible-labour-bg.html">Невидимият труд →</a></div><footer class="author-rights"><strong>© 2026 Ивета Пламенова</strong><p>Всички права запазени. Копирането, препубликуването и разпространението на авторските материали без изрично разрешение от Ивета Пламенова са забранени, освен в предвидените от закона случаи. Споделянето на връзка към публикацията е разрешено.</p></footer>
+</div><script>(function(){var links=document.querySelectorAll('.site-language a');links.forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('portfolio-language',a.dataset.language);}catch(e){}if(location.hash){a.href=a.href.split('#')[0]+location.hash;}});});try{if(location.pathname==='/' && !location.hash && !location.search && localStorage.getItem('portfolio-language')==='bg'){location.replace('index-bg.html');}}catch(e){}})();</script><!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "193de4475b104747a2dbc130ed22247e"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics --><script>
+(function () {
+  const content = document.querySelector('main.author-protected');
+  if (!content) return;
+  const allowed = 'input,textarea,[contenteditable="true"],a[href^="mailto:"],a[href^="tel:"]';
+  for (const type of ['contextmenu','dragstart']) {
+    content.addEventListener(type, function (event) {
+      if (!event.target.closest('a,button,summary,input,textarea,video,audio,[contenteditable="true"]')) event.preventDefault();
+    });
+  }
+  for (const type of ['copy','cut']) {
+    document.addEventListener(type, function (event) {
+      const selection = window.getSelection();
+      if (selection && !selection.isCollapsed && selection.rangeCount) {
+        const range = selection.getRangeAt(0);
+        const parent = range.commonAncestorContainer;
+        const el = parent.nodeType === 1 ? parent : parent.parentElement;
+        if (el && el.closest(allowed)) return;
+        if (range.intersectsNode(content)) event.preventDefault();
+      } else if (content.contains(event.target) && !event.target.closest(allowed)) {
+        event.preventDefault();
+      }
+    });
+  }
+})();
+</script></body></html>
